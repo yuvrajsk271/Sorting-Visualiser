@@ -1,0 +1,11 @@
+.array-container {
+margin-left: 30px;
+margin-top: 10px;
+}
+
+.array-bar {
+    width: 3px;
+    background-color: rgb(134, 188, 255);
+    display: inline-block;
+    margin: 0 1px;
+}
